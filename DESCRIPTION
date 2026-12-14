@@ -2,7 +2,7 @@ Type: Package
 Package: tidyLPA
 Title: Easily Carry Out Latent Profile Analysis (LPA) Using Open-Source
         or Commercial Software
-Version: 2.0.2
+Version: 2.0.3
 Authors@R: 
     c(person(given = c("Joshua", "M"),
              family = "Rosenberg",
@@ -43,14 +43,14 @@ BugReports: https://github.com/data-edu/tidyLPA/issues
 Depends: R (>= 2.10), tidySEM (>= 0.2.10)
 Imports: dplyr, ggplot2 (>= 4.0.1), mclust, methods, MplusAutomation,
         tibble, rlang
-Suggests: knitr, lme4, missForest, parallel, pillar, rmarkdown,
-        testthat, OpenMx, mix
+Suggests: knitr, lme4, missForest, pillar, rmarkdown, testthat, OpenMx,
+        mix
 VignetteBuilder: knitr
 Encoding: UTF-8
 LazyData: true
-RoxygenNote: 7.3.3
+Config/roxygen2/version: 8.0.0
 NeedsCompilation: no
-Packaged: 2026-02-24 17:51:11 UTC; jrosenb8
+Packaged: 2026-12-13 22:41:21 UTC; jrosenb8
 Author: Joshua M Rosenberg [aut, cre],
   Caspar van Lissa [aut],
   Jennifer A Schmidt [ctb],
@@ -58,4 +58,4 @@ Author: Joshua M Rosenberg [aut, cre],
   Daniel Anderson [ctb],
   Matthew J. Schell [ctb]
 Repository: CRAN
-Date/Publication: 2026-02-25 06:30:08 UTC
+Date/Publication: 2026-12-14 08:40:02 UTC

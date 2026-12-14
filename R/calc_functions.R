@@ -243,7 +243,7 @@ estimates.Mclust <- function(model, ...){
 estimates.MxModel <- function(model, ...){
   # Select means, variances, covariances of class-specific parameters; drop est_se
   df <- tryCatch({
-    table_results(model, columns = NULL)
+    table_results(model, columns = NULL, format_numeric = FALSE)
   }, error = function(e){ return(NULL) })
   theclass <- suppressWarnings(as.integer(gsub("class", "", df$class))) # Because only weights throws warning
   if(!isTRUE(length(theclass) == nrow(df))) theclass <- 1
@@ -354,8 +354,8 @@ calc_fitindices.Mclust <- function(model, fitindices, ...){
                                                        "V" = (nvars * nclass),
                                                        "VVI" = (nvars * nclass),
                                                        # Add covariances
-                                                       "EEE" = nvars + (nvars * (nvars-1)),
-                                                       "VVV" = (nvars * nclass) + ((nvars * (nvars-1)) * nclass),
+                                                       "EEE" = nvars + (nvars * (nvars-1) / 2),
+                                                       "VVV" = (nvars * nclass) + ((nvars * (nvars-1) / 2) * nclass),
                                                        nvars)# "E" partially matches EXPR, so use default option for "E" models.
 
   n <- model$n

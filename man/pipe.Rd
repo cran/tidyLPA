@@ -3,6 +3,9 @@
 \name{\%>\%}
 \alias{\%>\%}
 \title{Pipe}
+\usage{
+lhs \%>\% rhs
+}
 \arguments{
 \item{lhs, rhs}{An object and a function to apply to it}
 }

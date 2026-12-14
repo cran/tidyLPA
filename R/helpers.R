@@ -17,6 +17,7 @@
 #' @name %>%
 #' @rdname pipe
 #' @export
+#' @usage lhs \%>\% rhs
 #' @param lhs,rhs An object and a function to apply to it
 #' @examples
 #' # Instead of
